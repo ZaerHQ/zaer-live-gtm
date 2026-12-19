@@ -1,5 +1,5 @@
 homepage: "https://zaer.live"
 documentation: "https://zaer.ai/developers/tag-manager"
 versions:
-  - sha: caedacf129e04f460fd739a7e73801740d408335
+  - sha: 22a922312f2efc569c0a9dc9a2a27b47c569808c
     changeNotes: Initial release.
