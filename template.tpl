@@ -37,7 +37,6 @@ ___TEMPLATE_PARAMETERS___
     "name": "siteKey",
     "displayName": "Site key",
     "simpleValueType": true,
-    "defaultValue": "{SITE_KEY}",
     "valueValidators": [
       {
         "type": "REGEX",
