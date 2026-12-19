@@ -1,5 +1,7 @@
 homepage: "https://zaer.live"
 documentation: "https://zaer.ai/developers/tag-manager"
 versions:
+  - sha: 77299c41572b7643ffa993e8715cd9653e6e9d34
+    changeNotes: The Site key box starts empty.
   - sha: 22a922312f2efc569c0a9dc9a2a27b47c569808c
     changeNotes: Initial release.
